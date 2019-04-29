@@ -5,5 +5,6 @@ If you find there isn't a page for what you want or you still have questions abo
 ### Table of Contents
 
 * [Patching a Show](https://github.com/teslaworksumn/lightshow-Gallium/wiki/Patching-a-Show)
+* [Using Midilights](https://github.com/teslaworksumn/lightshow-Gallium/wiki/Using-Midilights)
 
 
